@@ -1,0 +1,19 @@
+# Python
+*.py[cod]
+*.so
+*.egg-info
+*.egg
+*.dist-info
+*.whl
+__pycache__/
+.cache/
+.pytest_cache/
+.tox/
+build/
+dist/
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/

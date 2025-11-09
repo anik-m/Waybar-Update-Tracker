@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "waybar-update-tracker"
+version = "0.1.0"
+description = "A Waybar module for checking pacman updates"
+readme = "README.md"
+requires-python = ">=3.7"
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+]
+
+[project.scripts]
+# Create an executable named "waybar-update-tracker"
+# Point it to the "main" function inside the "waybar_update_tracker" package
+waybar-update-tracker = "waybar_update_tracker.main:main"
